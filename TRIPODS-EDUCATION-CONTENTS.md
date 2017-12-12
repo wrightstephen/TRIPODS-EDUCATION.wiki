@@ -11,11 +11,19 @@ On this page, we'll keep track of the material that's uploaded in the repository
 
 The main subdirectories are
 
-* ### SLIDES. ### Contains slide presentations of material related to data science fundamentals. These can be slides used in classes or summer schools or bootcamps, or review talks.
+* ### SLIDES. ###  
 
-* ### TEXT. ### Review papers, class notes, manuscripts.
+Contains slide presentations of material related to data science fundamentals. These can be slides used in classes or summer schools or bootcamps, or review talks.
 
-* ### VIDEOS. ### Videos of talks or demos.
+* ### TEXT. ### 
 
-* ### EXERCISES. ### Exercises that could be used for assignments or projects in classes or summer schools / bootcamps. May also contain data and code for programming exercises.
+Review papers, class notes, manuscripts.
+
+* ### VIDEOS. ### 
+
+Videos of talks or demos.
+
+* ### EXERCISES. ### 
+
+Exercises that could be used for assignments or projects in classes or summer schools / bootcamps. May also contain data and code for programming exercises.
 
